@@ -1,6 +1,6 @@
 # 🛡️ Deep Learning Model Robustness Analysis
 
-<div align="center">
+
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
@@ -11,7 +11,7 @@
 
 [**Live project site**](https://cbratkovics.github.io/robust-computer-vision/) | [🔗 **View Repository**](https://github.com/cbratkovics/robust-computer-vision) | [📊 **Results**](#-results--findings) | [🚀 **Quick Start**](#-quick-start)
 
-</div>
+
 
 ---
 
