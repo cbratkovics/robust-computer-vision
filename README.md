@@ -1,7 +1,5 @@
 # 🛡️ Deep Learning Model Robustness Analysis
 
-
-
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
@@ -9,9 +7,7 @@
 
 **Evaluating the robustness of popular pre-trained image classification models against real-world perturbations**
 
-[**Live project site**](https://cbratkovics.github.io/robust-computer-vision/) | [🔗 **View Repository**](https://github.com/cbratkovics/robust-computer-vision) | [📊 **Results**](#-results--findings) | [🚀 **Quick Start**](#-quick-start)
-
-
+[Project site](https://cbratkovics.github.io/robust-computer-vision/) · [Repository](https://github.com/cbratkovics/robust-computer-vision) · [Notebook and saved outputs](https://github.com/cbratkovics/robust-computer-vision/blob/main/CNN.ipynb)
 
 ---
 
@@ -28,21 +24,15 @@ In real-world applications, image classification models encounter various pertur
 
 ## 🖼️ **Visual Comparison**
 
-<div align="center">
-
 ### 📸 Original vs Perturbed Images
 
 | Original Image | Applied Perturbations |
 |:---:|:---:|
 | <img src="./images/justice_league.png" alt="Original" width="300"/> | <img src="./images/perturbated_images.png" alt="Perturbed" width="500"/> |
 
-</div>
-
 ---
 
 ## 🏗️ **Model Architecture Overview**
-
-<div align="center">
 
 | Model | Type | Parameters | ImageNet Top-5 Accuracy |
 |:---:|:---:|:---:|:---:|
@@ -50,8 +40,6 @@ In real-world applications, image classification models encounter various pertur
 | **ResNet50** | Residual Network | 25.6M | 92.1% |
 | **DenseNet121** | Dense Connectivity | 8.0M | 93.6% |
 | **EfficientNetB0** | Efficient Architecture | 5.3M | 93.3% |
-
-</div>
 
 ### 🎨 **Why These Models?**
 - ✅ **Architectural Diversity**: Different design philosophies
@@ -65,8 +53,6 @@ In real-world applications, image classification models encounter various pertur
 
 We applied **10 carefully selected perturbations** that mirror real-world scenarios:
 
-<div align="center">
-
 | 🌟 **Lighting & Quality** | 🔄 **Geometric** | 📡 **Noise** |
 |:---:|:---:|:---:|
 | Increased Brightness | 90° Rotation | Random Noise |
@@ -75,15 +61,11 @@ We applied **10 carefully selected perturbations** that mirror real-world scenar
 | Defocus Blur | | |
 | Fog Effect | | |
 
-</div>
-
 ---
 
 ## 📊 **Results & Findings**
 
 ### 🏆 **Prediction Consistency Champions**
-
-<div align="center">
 
 | 🥇 **Rank** | **Model** | **Consistency Score** | **Performance** |
 |:---:|:---:|:---:|:---:|
@@ -92,11 +74,7 @@ We applied **10 carefully selected perturbations** that mirror real-world scenar
 | 3️⃣ | **EfficientNetB0** | **20%** | 🟠 Poor |
 | 4️⃣ | **ResNet50** | **0%** | 🔴 Failed |
 
-</div>
-
 ### 📈 **Feature Similarity Analysis**
-
-<div align="center">
 
 | **Model** | **Cosine Similarity** | **Euclidean Similarity** | **Overall Robustness** |
 |:---:|:---:|:---:|:---:|
@@ -105,17 +83,11 @@ We applied **10 carefully selected perturbations** that mirror real-world scenar
 | **ResNet50** | **0.47** 🥉 | **0.95** 🥇 | 🟠 Inconsistent |
 | **EfficientNetB0** | **0.27** | **0.85** | 🔴 Least Robust |
 
-</div>
-
 ---
 
 ## 🎯 **Key Insights**
 
-<div align="center">
-
 ### 🏅 **The Winner: DenseNet121**
-
-</div>
 
 > **DenseNet121** emerged as the clear winner, demonstrating exceptional robustness across all metrics.
 
@@ -161,17 +133,15 @@ git clone https://github.com/cbratkovics/robust-computer-vision.git
 cd robust-computer-vision
 
 # Install dependencies
-pip install -r requirements.txt
+python -m pip install jupyterlab tensorflow pillow scipy numpy matplotlib
 
 # Run the analysis
-python robustness_analysis.py
+jupyter lab CNN.ipynb
 ```
 
 ---
 
 ## 🔮 **Future Enhancements**
-
-<div align="center">
 
 | 🎯 **Planned Improvements** |
 |:---:|
@@ -180,8 +150,6 @@ python robustness_analysis.py
 | 🧪 **Additional Models** - Test Vision Transformers and modern architectures |
 | 📱 **Real-time Demo** - Interactive web application for live testing |
 | 📈 **Automated Reporting** - Generate comprehensive analysis reports |
-
-</div>
 
 ---
 
@@ -197,11 +165,9 @@ We welcome contributions! Please feel free to:
 
 ## 📄 **License**
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+The project declares the MIT License.
 
 ---
-
-<div align="center">
 
 **Created with ❤️ by [Christopher Bratkovics](https://github.com/cbratkovics)**
 
@@ -209,5 +175,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 [![GitHub stars](https://img.shields.io/github/stars/cbratkovics/robust-computer-vision.svg?style=social&label=Star)](https://github.com/cbratkovics/robust-computer-vision)
 [![GitHub forks](https://img.shields.io/github/forks/cbratkovics/robust-computer-vision.svg?style=social&label=Fork)](https://github.com/cbratkovics/robust-computer-vision)
-
-</div>
