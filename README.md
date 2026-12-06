@@ -9,7 +9,7 @@
 
 **Evaluating the robustness of popular pre-trained image classification models against real-world perturbations**
 
-[🔗 **View Repository**](https://github.com/cbratkovics/robustness-analysis) | [📊 **Results**](#-results--findings) | [🚀 **Quick Start**](#-quick-start)
+[**Live project site**](https://cbratkovics.github.io/robust-computer-vision/) | [🔗 **View Repository**](https://github.com/cbratkovics/robust-computer-vision) | [📊 **Results**](#-results--findings) | [🚀 **Quick Start**](#-quick-start)
 
 </div>
 
@@ -157,8 +157,8 @@ euclidean_eval()    # Computes euclidean distance metrics
 
 ```bash
 # Clone the repository
-git clone https://github.com/cbratkovics/robustness-analysis.git
-cd robustness-analysis
+git clone https://github.com/cbratkovics/robust-computer-vision.git
+cd robust-computer-vision
 
 # Install dependencies
 pip install -r requirements.txt
@@ -207,7 +207,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ⭐ **Star this repo if you found it helpful!** ⭐
 
-[![GitHub stars](https://img.shields.io/github/stars/cbratkovics/robustness-analysis.svg?style=social&label=Star)](https://github.com/cbratkovics/robustness-analysis)
-[![GitHub forks](https://img.shields.io/github/forks/cbratkovics/robustness-analysis.svg?style=social&label=Fork)](https://github.com/cbratkovics/robustness-analysis)
+[![GitHub stars](https://img.shields.io/github/stars/cbratkovics/robust-computer-vision.svg?style=social&label=Star)](https://github.com/cbratkovics/robust-computer-vision)
+[![GitHub forks](https://img.shields.io/github/forks/cbratkovics/robust-computer-vision.svg?style=social&label=Fork)](https://github.com/cbratkovics/robust-computer-vision)
 
 </div>
